@@ -1,12 +1,12 @@
 import { ArrowLeft, Gauge } from 'lucide-react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { SectionBanner } from '@/components/layout/section-banner'
 import { LessonRow } from '@/components/media/lesson-row'
 import { AnimatedNumber } from '@/components/motion/animated-number'
 import { Reveal } from '@/components/motion/reveal'
 import { EmptyList } from '@/components/states/list-states'
 import { buttonClass } from '@/components/ui/button'
-import { assetPath } from '@/lib/asset'
 import { nav } from '@/lib/copy'
 import { getRecentVideos } from '@/lib/data'
 import { formatCount, formatDay } from '@/lib/format'
@@ -22,18 +22,12 @@ export default async function ProfilePage() {
   return (
     <div className="page-width py-6 lg:py-10">
       <Reveal>
-        <section className="relative overflow-hidden rounded-[24px] bg-[#091714] p-6 text-white shadow-float sm:p-8 lg:p-10">
-          <img
-            src={assetPath('/brand/dna-unit-card.jpg')}
-            alt=""
-            aria-hidden
-            className="pointer-events-none absolute inset-0 size-full object-cover opacity-40"
-          />
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#091714]/95 via-[#091714]/75 to-[#091714]/50"
-          />
-          <div className="relative z-10 flex flex-wrap items-center gap-5">
+        <SectionBanner
+          image="/brand/login-bio-art.jpg"
+          alt="مجسم ثلاثي الأبعاد لخلية نباتية متداخلة مع شريط DNA"
+          imagePosition="object-center"
+        >
+          <div className="flex flex-wrap items-center gap-5">
             <span
               aria-hidden
               className="grid size-16 shrink-0 place-items-center rounded-2xl border-2 border-[#a3e635]/60 bg-carmine font-display text-2xl font-extrabold text-white shadow-float"
@@ -47,7 +41,7 @@ export default async function ProfilePage() {
               <h1 className="type-page mt-1.5 text-white">{student.name}</h1>
             </div>
           </div>
-        </section>
+        </SectionBanner>
       </Reveal>
 
       <Reveal delay={50} className="mt-5">

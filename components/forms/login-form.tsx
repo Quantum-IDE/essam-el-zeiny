@@ -18,8 +18,8 @@ import { startDemoSession } from '@/app/actions'
 import { ThemeToggle } from '@/components/layout/theme-toggle'
 import { Wordmark } from '@/components/layout/wordmark'
 import { Reveal } from '@/components/motion/reveal'
-import { StomaDoor } from '@/components/plates/stoma-door'
 import { Button } from '@/components/ui/button'
+import { assetPath } from '@/lib/asset'
 import { nav, siteName } from '@/lib/copy'
 import { cn } from '@/lib/utils'
 
@@ -482,8 +482,27 @@ export function LoginForm() {
         </p>
       </main>
 
-      <div className="ground-ink relative order-1 h-[28vh] shrink-0 overflow-hidden lg:order-2 lg:col-span-6 lg:h-auto">
-        <StomaDoor open={open} />
+      <div className="relative order-1 h-[34vh] shrink-0 overflow-hidden bg-[#06110e] sm:h-[38vh] lg:order-2 lg:col-span-6 lg:h-auto lg:min-h-dvh">
+        <img
+          src={assetPath('/brand/teacher-login.jpg')}
+          alt={`الأستاذ ${siteName} أستاذ مادة الأحياء`}
+          className={cn(
+            'size-full object-cover object-[50%_18%] transition-transform duration-700 ease-out',
+            open ? 'scale-106 brightness-108' : 'scale-100',
+          )}
+        />
+        <div
+          aria-hidden
+          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#06110e]/85 via-transparent to-[#06110e]/25 lg:bg-gradient-to-l lg:from-[#06110e]/45 lg:via-transparent lg:to-transparent"
+        />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 hidden p-8 lg:block">
+          <p className="inline-block rounded-full border border-[#a3e635]/40 bg-[#091714]/80 px-3.5 py-1 text-xs font-bold text-[#a3e635] backdrop-blur-sm">
+            منصة الأحياء · الصف الثالث الثانوي
+          </p>
+          <p className="font-display mt-2.5 text-2xl font-extrabold text-white drop-shadow">
+            الأستاذ {siteName}
+          </p>
+        </div>
       </div>
     </div>
   )
