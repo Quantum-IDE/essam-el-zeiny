@@ -21,16 +21,16 @@ export default async function SolvePage() {
   return (
     <div className="page-width py-6 lg:py-10">
       <Reveal>
-        <section className="relative overflow-hidden rounded-[24px] bg-[#091714] p-6 text-white shadow-float sm:p-8">
+        <section className="relative overflow-hidden rounded-[24px] bg-[#091714] p-6 text-white shadow-float sm:p-8 lg:min-h-[190px] lg:p-10">
           <img
-            src={assetPath('/brand/solve-quiz-hero.jpg')}
+            src={assetPath('/brand/teacher-solve.jpg')}
             alt=""
             aria-hidden
-            className="pointer-events-none absolute inset-0 size-full object-cover opacity-40"
+            className="pointer-events-none absolute inset-0 size-full object-cover object-[20%_22%] opacity-65"
           />
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#091714]/95 via-[#091714]/75 to-[#091714]/55"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#091714]/95 via-[#091714]/72 to-[#091714]/15"
           />
           <div className="relative z-10 flex flex-wrap items-end justify-between gap-4">
             <div className="flex items-start gap-3.5">

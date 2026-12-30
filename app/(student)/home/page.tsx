@@ -28,14 +28,14 @@ export default async function HomePage() {
       <Reveal>
         <section className="relative overflow-hidden rounded-[24px] bg-[#091714] p-6 text-white shadow-float sm:p-8 lg:flex lg:items-center lg:justify-between lg:gap-8 lg:p-10">
           <img
-            src={assetPath('/brand/hero-bio-lab.jpg')}
+            src={assetPath('/brand/teacher-welcome.jpg')}
             alt=""
             aria-hidden
-            className="pointer-events-none absolute inset-0 size-full object-cover opacity-35"
+            className="pointer-events-none absolute inset-0 size-full object-cover object-[22%_20%] opacity-60"
           />
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#091714]/95 via-[#091714]/75 to-[#091714]/65"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#091714]/95 via-[#091714]/70 to-[#091714]/15"
           />
 
           <div className="relative z-10">

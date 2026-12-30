@@ -351,6 +351,67 @@ export default function PublicHome() {
           </div>
         </section>
 
+        {/* ── Teacher Spotlight Section with Custom Studio Portrait ── */}
+        <section id="teacher" aria-labelledby="teacher-heading" className="page-width pt-4 pb-10 lg:pb-16">
+          <Reveal className="bio-hex-bg overflow-hidden rounded-[26px] border border-white/10 p-6 text-white shadow-float sm:p-10 lg:grid lg:grid-cols-12 lg:items-center lg:gap-10 lg:p-12">
+            <div className="lg:col-span-5">
+              <div className="overflow-hidden rounded-[22px] border border-[#a3e635]/35 bg-[#091714] shadow-float">
+                <img
+                  src={assetPath('/brand/teacher-hero.jpg')}
+                  alt={`الأستاذ ${siteName} أستاذ مادة الأحياء`}
+                  className="aspect-[4/3] w-full object-cover object-top"
+                />
+              </div>
+            </div>
+
+            <div className="mt-7 lg:col-span-7 lg:mt-0">
+              <span className="inline-block rounded-full border border-[#a3e635]/40 bg-[#0d221d]/85 px-3.5 py-1 text-xs font-bold text-[#a3e635]">
+                مدرس المادة
+              </span>
+              <h2 id="teacher-heading" className="type-page mt-3 text-white">
+                الأستاذ {siteName}
+              </h2>
+              <p className="mt-1 text-sm font-semibold text-[#a3e635]">
+                أستاذ الأحياء وعلوم الأرض — الصف الثالث الثانوي
+              </p>
+              <p className="mt-4 max-w-[38em] text-sm leading-relaxed text-white/80 sm:text-base">
+                منهج الأحياء بيتفهم بالرسم والمشاهدة قبل الحفظ. هنا كل درس متقسم بوضوح: تفهم الفكرة على اللوحة العلمية الأول، وبعدين تحل على نفس الرسم بالأرقام لحد ما تضمن الدرجة النهائية.
+              </p>
+
+              <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+                <div className="rounded-xl border border-white/10 bg-white/5 px-4 py-3">
+                  <span className="block text-xs font-bold text-[#a3e635]">٠١</span>
+                  <span className="mt-0.5 block text-sm font-bold text-white">شرح بالرسم</span>
+                </div>
+                <div className="rounded-xl border border-white/10 bg-white/5 px-4 py-3">
+                  <span className="block text-xs font-bold text-[#a3e635]">٠٢</span>
+                  <span className="mt-0.5 block text-sm font-bold text-white">حل وتدريب منظم</span>
+                </div>
+                <div className="rounded-xl border border-white/10 bg-white/5 px-4 py-3">
+                  <span className="block text-xs font-bold text-[#a3e635]">٠٣</span>
+                  <span className="mt-0.5 block text-sm font-bold text-white">متابعة للمستوى</span>
+                </div>
+              </div>
+
+              <div className="mt-7 flex flex-wrap items-center gap-3">
+                <Link
+                  href={nav.login.href}
+                  className="pressable inline-flex min-h-11 items-center gap-2 rounded-full bg-[#a3e635] px-7 text-sm font-extrabold text-[#091714] shadow-float hover:bg-[#bef264]"
+                >
+                  ابدأ مع المستر
+                  <ArrowLeft aria-hidden size={16} strokeWidth={2.3} />
+                </Link>
+                <a
+                  href="#method"
+                  className="pressable inline-flex min-h-11 items-center rounded-full border border-white/25 bg-white/5 px-6 text-sm font-bold text-white hover:bg-white/10"
+                >
+                  شاهد طريقة الشرح
+                </a>
+              </div>
+            </div>
+          </Reveal>
+        </section>
+
         {/* ── Comparison Section: Explain vs Solve ── */}
         <section id="method" aria-labelledby="pair" className="page-width py-12 lg:py-20">
           <Reveal className="bio-card overflow-hidden p-6 sm:p-10 lg:p-12">

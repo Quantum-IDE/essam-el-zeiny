@@ -15,14 +15,14 @@ export default async function ImmunePage() {
     <div className="bio-hex-bg relative min-h-[calc(100dvh-60px)] overflow-hidden text-white md:flex md:min-h-dvh md:items-center">
       {/* Subtle full-bleed 3D immune backdrop */}
       <img
-        src={assetPath('/brand/immune-3d-hero.jpg')}
+        src={assetPath('/brand/teacher-immune.jpg')}
         alt=""
         aria-hidden
-        className="pointer-events-none absolute inset-0 size-full object-cover opacity-35"
+        className="pointer-events-none absolute inset-0 size-full object-cover object-[22%_20%] opacity-55"
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#091714]/92 via-[#091714]/75 to-[#091714]/88"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#091714]/92 via-[#091714]/68 to-[#091714]/25"
       />
 
       <div className="page-width relative z-10 grid items-center gap-10 py-14 md:grid-cols-12">

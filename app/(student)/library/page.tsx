@@ -19,16 +19,16 @@ export default async function LibraryPage() {
   return (
     <div className="page-width py-6 lg:py-10">
       <Reveal>
-        <section className="relative overflow-hidden rounded-[24px] bg-[#240a0f] p-5 text-white shadow-float sm:p-8">
+        <section className="relative overflow-hidden rounded-[24px] bg-[#240a0f] p-5 text-white shadow-float sm:p-8 lg:min-h-[190px] lg:p-10">
           <img
-            src={assetPath('/brand/library-banner.jpg')}
+            src={assetPath('/brand/teacher-library.jpg')}
             alt=""
             aria-hidden
-            className="pointer-events-none absolute inset-0 size-full object-cover opacity-45"
+            className="pointer-events-none absolute inset-0 size-full object-cover object-[20%_20%] opacity-65"
           />
           <div
             aria-hidden
-            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#3a0d16]/95 via-[#3a0d16]/75 to-[#1d070b]/55"
+            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#3a0d16]/95 via-[#3a0d16]/72 to-[#1d070b]/15"
           />
           <div className="relative z-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
             <div className="flex items-start gap-3.5">
