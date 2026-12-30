@@ -353,14 +353,18 @@ export default function PublicHome() {
 
         {/* ── Teacher Spotlight Section with Custom Studio Portrait ── */}
         <section id="teacher" aria-labelledby="teacher-heading" className="page-width pt-4 pb-10 lg:pb-16">
-          <Reveal className="bio-hex-bg overflow-hidden rounded-[26px] border border-white/10 p-6 text-white shadow-float sm:p-10 lg:grid lg:grid-cols-12 lg:items-center lg:gap-10 lg:p-12">
+          <Reveal className="bio-hex-bg overflow-hidden rounded-[26px] border border-[#a3e635]/20 p-5 text-white shadow-float sm:p-10 lg:grid lg:grid-cols-12 lg:items-center lg:gap-10 lg:p-12">
             <div className="lg:col-span-5">
-              <div className="overflow-hidden rounded-[22px] border border-[#a3e635]/35 bg-[#091714] shadow-float">
+              <div className="relative overflow-hidden rounded-[22px] border border-[#a3e635]/35 bg-[#091714] shadow-float">
                 <img
                   src={assetPath('/brand/teacher-hero.jpg')}
                   alt={`الأستاذ ${siteName} أستاذ مادة الأحياء`}
-                  className="aspect-[4/3] w-full object-cover object-top"
+                  className="aspect-[4/3] w-full object-cover object-[50%_18%]"
                 />
+                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#091714]/90 via-[#091714]/40 to-transparent px-4 py-3">
+                  <p className="text-xs font-bold text-[#a3e635]">الأستاذ {siteName}</p>
+                  <p className="text-[11px] text-white/80">أحياء الثانوية العامة</p>
+                </div>
               </div>
             </div>
 

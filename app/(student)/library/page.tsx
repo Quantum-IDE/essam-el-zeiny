@@ -1,10 +1,10 @@
 import { BookOpen } from 'lucide-react'
 import type { Metadata } from 'next'
+import { SectionBanner } from '@/components/layout/section-banner'
 import { LibraryBrowser } from '@/components/library/library-browser'
 import { Reveal } from '@/components/motion/reveal'
 import { LeafStrip } from '@/components/plates/leaf-strip'
 import { PointerNumber } from '@/components/pointer/pointer-parts'
-import { assetPath } from '@/lib/asset'
 import { nav } from '@/lib/copy'
 import { getCategories, getFiles } from '@/lib/data'
 import { plates } from '@/lib/data/plates'
@@ -19,33 +19,28 @@ export default async function LibraryPage() {
   return (
     <div className="page-width py-6 lg:py-10">
       <Reveal>
-        <section className="relative overflow-hidden rounded-[24px] bg-[#240a0f] p-5 text-white shadow-float sm:p-8 lg:min-h-[190px] lg:p-10">
-          <img
-            src={assetPath('/brand/teacher-library.jpg')}
-            alt=""
-            aria-hidden
-            className="pointer-events-none absolute inset-0 size-full object-cover object-[20%_20%] opacity-65"
-          />
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#3a0d16]/95 via-[#3a0d16]/72 to-[#1d070b]/15"
-          />
-          <div className="relative z-10 flex flex-col justify-between gap-4 md:flex-row md:items-end">
-            <div className="flex items-start gap-3.5">
-              <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-white text-carmine sm:size-12">
-                <BookOpen aria-hidden size={22} strokeWidth={2} />
-              </span>
-              <div>
-                <p className="text-xs font-bold text-white/80">٠٣ — المراجع</p>
-                <h1 className="type-page mt-0.5 text-white">{nav.library.label}</h1>
-                <p className="mt-1 text-sm text-white/80">كتب ومذكرات PDF مصنفة في مكان واحد للقراءة والتحميل.</p>
-              </div>
+        <SectionBanner
+          image="/brand/teacher-library.jpg"
+          alt="الأستاذ عصام الزيني أمام مكتبة الكتب والمراجع"
+          tone="carmine"
+          imagePosition="object-[30%_16%]"
+        >
+          <div className="flex items-start gap-3.5">
+            <span className="grid size-12 shrink-0 place-items-center rounded-2xl bg-white text-carmine">
+              <BookOpen aria-hidden size={22} strokeWidth={2} />
+            </span>
+            <div>
+              <p className="text-xs font-bold text-white/80">٠٣ — المراجع</p>
+              <h1 className="type-page mt-0.5 text-white">{nav.library.label}</h1>
+              <p className="mt-1.5 text-sm leading-relaxed text-white/85">كتب ومذكرات PDF مصنفة في مكان واحد للقراءة والتحميل.</p>
             </div>
-            <span className="w-fit rounded-full border border-white/25 bg-black/30 px-4 py-1.5 text-xs font-bold text-white backdrop-blur-sm">
+          </div>
+          <div className="mt-5">
+            <span className="inline-flex rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-bold text-white">
               {files.length} ملف
             </span>
           </div>
-        </section>
+        </SectionBanner>
       </Reveal>
 
       <Reveal className="bio-card mt-5 p-3 sm:p-5" delay={60}>

@@ -1,6 +1,7 @@
 import { ArrowLeft, BookOpen, CirclePlay, Dna, Gauge, ListChecks } from 'lucide-react'
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { SectionBanner } from '@/components/layout/section-banner'
 import { AnimatedNumber } from '@/components/motion/animated-number'
 import { Reveal } from '@/components/motion/reveal'
 import { buttonClass } from '@/components/ui/button'
@@ -24,45 +25,38 @@ export default async function HomePage() {
 
   return (
     <div className="page-width py-6 lg:py-10">
-      {/* ── Cinematic Bio-Lab Welcome Banner ── */}
+      {/* ── Editorial Welcome Banner with Crisp Teacher Portrait ── */}
       <Reveal>
-        <section className="relative overflow-hidden rounded-[24px] bg-[#091714] p-6 text-white shadow-float sm:p-8 lg:flex lg:items-center lg:justify-between lg:gap-8 lg:p-10">
-          <img
-            src={assetPath('/brand/teacher-welcome.jpg')}
-            alt=""
-            aria-hidden
-            className="pointer-events-none absolute inset-0 size-full object-cover object-[22%_20%] opacity-60"
-          />
-          <div
-            aria-hidden
-            className="pointer-events-none absolute inset-0 bg-gradient-to-l from-[#091714]/95 via-[#091714]/70 to-[#091714]/15"
-          />
-
-          <div className="relative z-10">
-            <p className="inline-block rounded-full border border-[#a3e635]/40 bg-[#0d221d]/80 px-3.5 py-1 text-xs font-bold text-[#a3e635] backdrop-blur-sm">
+        <SectionBanner
+          image="/brand/teacher-welcome.jpg"
+          alt="الأستاذ عصام الزيني أستاذ الأحياء"
+          imagePosition="object-[32%_16%]"
+        >
+          <div>
+            <p className="inline-block rounded-full border border-[#a3e635]/40 bg-[#0d221d]/85 px-3.5 py-1 text-xs font-bold text-[#a3e635]">
               {student.grade.name}
             </p>
             <h1 className="type-page mt-3 text-white">أهلًا يا {student.firstName}</h1>
-            <p className="mt-2 max-w-[38em] text-sm leading-relaxed text-white/80 sm:text-base">
+            <p className="mt-2 max-w-[36em] text-sm leading-relaxed text-white/80 sm:text-base">
               تابع دروس الشرح بالرسم، راجع الحلول المنظمة، وافتح ملفات المكتبة من مكان واحد مصمم عشان تذاكر بتركيز.
             </p>
           </div>
-          <div className="relative z-10 mt-6 flex flex-wrap items-center gap-3 lg:mt-0">
-            <div className="rounded-2xl border border-white/15 bg-black/35 px-5 py-3 backdrop-blur-sm">
+          <div className="mt-6 flex flex-wrap items-center gap-3">
+            <div className="rounded-2xl border border-white/15 bg-white/6 px-5 py-2.5">
               <span className="block text-[11px] font-semibold text-white/70">المستوى الحالي</span>
-              <span className="font-display text-3xl font-extrabold text-[#a3e635] tabular-nums">
+              <span className="font-display text-2xl font-extrabold text-[#a3e635] tabular-nums sm:text-3xl">
                 <AnimatedNumber value={student.level} />
               </span>
             </div>
             <Link
               href={nav.explain.href}
-              className="pressable inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#a3e635] px-7 text-sm font-extrabold text-[#091714] shadow-float transition-transform hover:-translate-y-0.5 sm:w-auto"
+              className="pressable inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#a3e635] px-7 text-sm font-extrabold text-[#091714] shadow-float transition-transform hover:-translate-y-0.5 hover:bg-[#bef264] sm:w-auto"
             >
               ابدأ المذاكرة
               <ArrowLeft aria-hidden size={17} strokeWidth={2.4} />
             </Link>
           </div>
-        </section>
+        </SectionBanner>
       </Reveal>
 
       {/* ── 3 Photographic KPI Cards ── */}
