@@ -97,7 +97,7 @@ export default async function LevelPage() {
             <span className="rounded-full bg-carmine-soft px-3 py-1 text-carmine tabular-nums">{written} / {structures.length}</span>
           </div>
           <div className="plate-surface overflow-x-auto rounded-2xl bg-glass p-3 sm:p-6">
-            <div className="mx-auto min-w-0 max-w-[960px]">
+            <div className="mx-auto min-w-[260px] max-w-[960px] md:min-w-[600px] lg:min-w-[720px]">
               <PlateFigure plate="animal-cell" pointers={pointers} layout="both" mode="highlight" reveal preload />
             </div>
           </div>
