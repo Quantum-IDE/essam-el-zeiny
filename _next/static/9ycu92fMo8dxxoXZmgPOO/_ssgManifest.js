@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fexplain\u002F[slug]","\u002Flibrary\u002F[slug]","\u002Fsolve\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

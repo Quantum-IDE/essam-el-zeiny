@@ -1,0 +1,8 @@
+:HL["/essam-el-zeiny/_next/static/chunks/1yug0n28shjlb.css","style"]
+:HL["/essam-el-zeiny/_next/static/media/4655c5de5ec1c59c-s.p.37uha4burdfkq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/essam-el-zeiny/_next/static/media/8e3724c22637e010-s.p.30fo1pzrwigmg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/essam-el-zeiny/brand/teacher-solve.jpg","image"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"solve","h":100,"c":"$Q3"}]]
+1:[["children",{"s":"(student)","h":104,"c":"$Q2"}]]
+0:{"b":"9ycu92fMo8dxxoXZmgPOO","t":{"t":{"s":"","h":88,"c":"$Q1"}}}

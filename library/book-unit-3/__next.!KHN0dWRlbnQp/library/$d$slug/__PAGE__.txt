@@ -1,0 +1,57 @@
+1:"$Sreact.fragment"
+2:"/essam-el-zeiny/_next/static/chunks/39t4wl-3al7wk.js"
+3:"/essam-el-zeiny/_next/static/chunks/20_bmeyz39t8o.js"
+4:I[26105,["$2","$3"],"default"]
+5:I[94704,["$2","$3"],"default"]
+6:"/essam-el-zeiny/_next/static/chunks/3bxtf0pqubu95.js"
+7:"/essam-el-zeiny/_next/static/chunks/3iw7x06rvtgc-.js"
+8:I[15398,["$2","$3","$6","$7"],""]
+9:"/essam-el-zeiny/_next/static/chunks/3u-2sth0l6ic0.js"
+a:"/essam-el-zeiny/_next/static/chunks/08w_ha4fx39w2.js"
+b:I[94196,["$2","$3","$9","$a"],"Image"]
+c:I[66305,["$2","$3","$6","$7"],"PlateFigure"]
+d:I[48600,["$2","$3"],"ScrollTopButton"]
+e:I[50328,["$2","$3"],"Analytics"]
+12:I[78840,["$2","$3","$9","$a"],"OfflineBar"]
+13:I[12489,["$2","$3","$9","$a"],"StudentShell"]
+14:"/essam-el-zeiny/_next/static/chunks/3khd3b3hfl2fy.js"
+15:I[63179,["$2","$3","$9","$a","$14"],"default"]
+25:"ViewportBoundary"
+26:I[72230,["$2","$3"],"$25"]
+27:"MetadataBoundary"
+28:I[72230,["$2","$3"],"$27"]
+29:"$Sreact.suspense"
+2a:I[89997,["$2","$3"],"IconMark"]
+:HL["/essam-el-zeiny/_next/static/chunks/1yug0n28shjlb.css","style"]
+10:X
+1e:X
+1e:C
+22:[["children",{"s":"__PAGE__","h":160,"d":{"r":"$L23","p":"$@24","v":null,"s":"$10"}}]]
+1f:[["children",{"s":{"n":"slug","t":"d","k":"book-unit-3","s":[]},"h":96,"d":{"r":"$L20","p":"$@21","v":"$1e","s":"$10"},"c":"$Q22"}]]
+1b:[["children",{"s":"library","h":100,"d":{"r":"$L1c","p":"$@1d","v":"$1e","s":"$10"},"c":"$Q1f"}]]
+11:[["children",{"s":"(student)","h":104,"d":{"r":["$","$1","c",{"children":[[["$","script","script-0",{"src":"/essam-el-zeiny/_next/static/chunks/3u-2sth0l6ic0.js","async":true}],["$","script","script-1",{"src":"/essam-el-zeiny/_next/static/chunks/08w_ha4fx39w2.js","async":true}]],[["$","a",null,{"href":"#main","className":"type-ui sr-only z-50 rounded-control bg-ink text-lit focus:not-sr-only focus:fixed focus:start-4 focus:top-3 focus:px-4 focus:py-3","children":"تخطَّ إلى المحتوى"}],["$","$L12",null,{}],["$","$L13",null,{"student":{"name":"أحمد شوقي","firstName":"أحمد","email":"ahmed.shawky@example.com","gradeName":"الصف الثالث الثانوي"},"children":["$","main",null,{"id":"main","className":"pb-[calc(76px+env(safe-area-inset-bottom))] md:pb-0","children":["$","$L4",null,{"parallelRouterKey":"children","error":"$15","errorStyles":[],"errorScripts":[["$","script","script-0",{"src":"/essam-el-zeiny/_next/static/chunks/3khd3b3hfl2fy.js","async":true}]],"template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"page-width overflow-x-clip py-4","children":[["$","$L8",null,{"href":"/","className":"group inline-flex min-h-11 items-center gap-2.5 font-display text-[17px] font-bold transition-opacity hover:opacity-85 sm:text-[19px] md:text-[21px] text-ink","aria-label":"منصة عصام الزيني","children":["$L16","$L17"]}],"$L18"]}],[]]}]}]}],"$L19"]]}],"p":"$@1a","v":null,"s":"$10"},"c":"$Q1b"}]]
+0:{"t":{"t":{"s":"","h":88,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/essam-el-zeiny/_next/static/chunks/1yug0n28shjlb.css","precedence":"next"}],["$","script","script-0",{"src":"/essam-el-zeiny/_next/static/chunks/39t4wl-3al7wk.js","async":true}],["$","script","script-1",{"src":"/essam-el-zeiny/_next/static/chunks/20_bmeyz39t8o.js","async":true}]],["$","html",null,{"lang":"ar-EG","dir":"rtl","suppressHydrationWarning":true,"className":"m3h4hG_variable HAR66G_variable","children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(){try{var t=localStorage.getItem('theme');if(t!=='dark'&&t!=='light'){t=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();"}}]}],["$","body",null,{"className":"font-sans text-ink antialiased selection:bg-carmine selection:text-white","children":[["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"className":"page-width overflow-x-clip py-4","children":[["$","$L8",null,{"href":"/","className":"group inline-flex min-h-11 items-center gap-2.5 font-display text-[17px] font-bold transition-opacity hover:opacity-85 sm:text-[19px] md:text-[21px] text-ink","aria-label":"منصة عصام الزيني","children":[["$","$Lb",null,{"src":"/essam-el-zeiny/brand/logo-emblem.png","alt":"","width":38,"height":38,"unoptimized":true,"className":"size-9 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105 md:size-10"}],["$","span",null,{"className":"flex flex-col justify-center gap-1 py-0.5","children":[["$","span",null,{"className":"leading-[1.3] whitespace-nowrap","children":"عصام الزيني"}],["$","span",null,{"className":"hidden font-sans text-[10.5px] leading-[1.35] font-medium whitespace-nowrap sm:block text-ink-soft","children":"أحياء · ثالث ثانوي"}]]}]]}],["$","div",null,{"className":"mt-8 grid items-center gap-8 md:grid-cols-12","children":[["$","div",null,{"className":"md:col-span-5","children":[["$","h1",null,{"className":"type-page","children":"هذه الصفحة غير موجودة."}],["$","$L8",null,{"href":"/home","className":"pressable type-ui inline-flex min-h-11 items-center justify-center gap-2 rounded-control px-6 text-center font-semibold disabled:cursor-not-allowed bg-[#9B1C2E] text-white shadow-card hover:-translate-y-0.5 hover:bg-[#7f1625] disabled:bg-ink-muted disabled:shadow-none mt-6","children":"ارجع إلى الرئيسية"}]]}],["$","$Lc",null,{"plate":"lymph-node","pointers":[{"id":"capsule","state":"silent"},{"id":"afferent","state":"silent"},{"id":"follicle","state":"silent"},{"id":"germinal","state":"indicated"},{"id":"medulla","state":"silent"},{"id":"efferent","state":"silent"}],"layout":"single","hideKey":true,"className":"mx-auto w-full max-w-[640px] md:col-span-7"}]]}]]}],[]]}],["$","$Ld",null,{}],["$","$Le",null,{}]]}]]}]]}],"p":"$@f","v":null,"s":"$10"},"c":"$Q11"},"h":{"r":["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#F1EEE7","media":"(prefers-color-scheme: light)"}],["$","meta","3",{"name":"theme-color","content":"#0C1412","media":"(prefers-color-scheme: dark)"}],["$","meta","4",{"name":"color-scheme","content":"light dark"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"كتاب الوحدة الثالثة | منصة عصام الزيني"}],["$","meta","1",{"name":"description","content":"كتب"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/essam-el-zeiny/icon.svg?icon.3zf2zdn888qr8.svg","sizes":"any","type":"image/svg+xml"}],["$","$L2a","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@2b","v":null,"s":"$10"}},"a":"$@2c","u":"$@2d","b":"9ycu92fMo8dxxoXZmgPOO"}
+2e:I[76171,["$2","$3","$9","$a"],"TabBar"]
+2f:"LoadingBoundaryProvider"
+30:I[26105,["$2","$3"],"$2f"]
+31:"/essam-el-zeiny/_next/static/chunks/030x0iize8mbc.js"
+32:I[18447,["$2","$3","$9","$a","$31"],"FileViewer"]
+33:I[72230,["$2","$3"],"OutletBoundary"]
+16:["$","$Lb",null,{"src":"/essam-el-zeiny/brand/logo-emblem.png","alt":"","width":38,"height":38,"unoptimized":true,"className":"size-9 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105 md:size-10"}]
+17:["$","span",null,{"className":"flex flex-col justify-center gap-1 py-0.5","children":[["$","span",null,{"className":"leading-[1.3] whitespace-nowrap","children":"عصام الزيني"}],["$","span",null,{"className":"hidden font-sans text-[10.5px] leading-[1.35] font-medium whitespace-nowrap sm:block text-ink-soft","children":"أحياء · ثالث ثانوي"}]]}]
+18:["$","div",null,{"className":"mt-8 grid items-center gap-8 md:grid-cols-12","children":[["$","div",null,{"className":"md:col-span-5","children":[["$","h1",null,{"className":"type-page","children":"هذه الصفحة غير موجودة."}],["$","$L8",null,{"href":"/home","className":"pressable type-ui inline-flex min-h-11 items-center justify-center gap-2 rounded-control px-6 text-center font-semibold disabled:cursor-not-allowed bg-[#9B1C2E] text-white shadow-card hover:-translate-y-0.5 hover:bg-[#7f1625] disabled:bg-ink-muted disabled:shadow-none mt-6","children":"ارجع إلى الرئيسية"}]]}],["$","$Lc",null,{"plate":"lymph-node","pointers":[{"id":"capsule","state":"silent"},{"id":"afferent","state":"silent"},{"id":"follicle","state":"silent"},{"id":"germinal","state":"indicated"},{"id":"medulla","state":"silent"},{"id":"efferent","state":"silent"}],"layout":"single","hideKey":true,"className":"mx-auto w-full max-w-[640px] md:col-span-7"}]]}]
+19:["$","$L2e",null,{}]
+1c:["$","$L30",null,{"loading":[["$","div","l",{"role":"status","className":"appear-late page-width py-10","children":[["$","span",null,{"className":"sr-only","children":"جارٍ التحميل…"}],["$","div",null,{"aria-hidden":true,"className":"flex flex-col gap-8","children":[["$","div",null,{"className":"overflow-hidden md:h-[180px]","children":["$","div",null,{"dir":"ltr","className":"relative w-full","style":{"aspectRatio":"2800 / 458"},"children":["$","$Lb",null,{"src":"/essam-el-zeiny/plates/leaf-section-contour.svg","alt":"","width":2800,"height":458,"unoptimized":true,"preload":false,"draggable":false,"className":"absolute h-auto max-w-none","style":{"width":"100%","left":"0%","top":"0%"}}]}]}],["$","div",null,{"className":"flex flex-col lg:order-1 lg:col-span-8","children":[["$","div",null,{"className":"mb-8 h-12 w-56 border-b-2 border-line"}],[["$","div","0",{"className":"flex items-end border-b border-line/40 pb-5 h-14","children":["$","div",null,{"className":"w-2/5 border-b-[1.5px] border-line"}]}],["$","div","1",{"className":"flex items-end border-b border-line/40 pb-5 h-14","children":["$","div",null,{"className":"w-2/5 border-b-[1.5px] border-line"}]}],["$","div","2",{"className":"flex items-end border-b border-line/40 pb-5 h-14","children":["$","div",null,{"className":"w-2/5 border-b-[1.5px] border-line"}]}],["$","div","3",{"className":"flex items-end border-b border-line/40 pb-5 h-14","children":["$","div",null,{"className":"w-2/5 border-b-[1.5px] border-line"}]}],["$","div","4",{"className":"flex items-end border-b border-line/40 pb-5 h-14","children":["$","div",null,{"className":"w-2/5 border-b-[1.5px] border-line"}]}],["$","div","5",{"className":"flex items-end border-b border-line/40 pb-5 h-14","children":["$","div",null,{"className":"w-2/5 border-b-[1.5px] border-line"}]}]]]}]]}]]}],[],null],"children":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]}]
+20:["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}]
+23:["$","$1","c",{"children":[["$","$L32",null,{"file":{"source":null,"isSample":true,"slug":"book-unit-3","title":"كتاب الوحدة الثالثة","category":{"slug":"books","name":"كتب"},"pages":88,"sizeBytes":13526630.4,"cover":"line"}}],[["$","script","script-0",{"src":"/essam-el-zeiny/_next/static/chunks/030x0iize8mbc.js","async":true}]],["$","$L33",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@34"}]}]]}]
+10:300
+34:null
+2d:true
+10:C
+2c:0
+21:"$undefined"
+1d:"$undefined"
+1a:"$undefined"
+f:"$undefined"
+2b:"$undefined"
+24:"$undefined"
