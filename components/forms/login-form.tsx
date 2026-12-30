@@ -144,15 +144,15 @@ export function LoginForm() {
   }
 
   return (
-    <div className="flex min-h-dvh flex-col bg-glass lg:grid lg:grid-cols-12">
-      <main className="order-2 flex flex-1 flex-col justify-between px-5 py-6 md:px-10 lg:order-1 lg:col-span-6 lg:px-14 lg:py-8">
-        <div className="flex items-center justify-between gap-3">
+    <div className="flex h-dvh flex-col overflow-hidden bg-glass lg:grid lg:grid-cols-12">
+      <main className="order-2 flex min-h-0 flex-1 flex-col justify-between overflow-hidden px-4 py-3 sm:px-8 sm:py-4 lg:order-1 lg:col-span-6 lg:h-dvh lg:px-14 lg:py-6">
+        <div className="flex shrink-0 items-center justify-between gap-3">
           <Wordmark href="/" />
           <ThemeToggle />
         </div>
 
-        <Reveal className="my-auto w-full max-w-[460px] py-8 lg:mx-auto">
-          <div className="bio-card p-6 sm:p-8">
+        <Reveal className="my-auto w-full max-w-[450px] py-2 lg:mx-auto">
+          <div className="bio-card p-4 sm:p-6">
             {/* Mode Switcher */}
             <div
               role="tablist"
@@ -197,7 +197,7 @@ export function LoginForm() {
 
             {/* ── LOGIN FORM ── */}
             {mode === 'login' ? (
-              <form onSubmit={handleLogin} noValidate className="mt-6 flex flex-col gap-5">
+              <form onSubmit={handleLogin} noValidate className="mt-4 flex flex-col gap-3.5 sm:mt-5 sm:gap-4">
                 <div>
                   <h1 className="type-section text-ink">أهلًا بعودتك</h1>
                   <p className="mt-1 text-sm text-ink-soft">أدخل بريدك الإلكتروني وكلمة المرور للدخول مباشرة.</p>
@@ -265,7 +265,7 @@ export function LoginForm() {
               </form>
             ) : (
               /* ── 2-STEP REGISTER FORM ── */
-              <form onSubmit={handleRegister} noValidate className="mt-6 flex flex-col gap-5">
+              <form onSubmit={handleRegister} noValidate className="mt-4 flex flex-col gap-3.5 sm:mt-5 sm:gap-4">
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <h1 className="type-section text-ink">حساب طالب جديد</h1>
@@ -471,23 +471,23 @@ export function LoginForm() {
               </form>
             )}
 
-            <p className="mt-5 border-t border-line/60 pt-4 text-center text-[11.5px] text-ink-muted">
+            <p className="mt-3.5 border-t border-line/60 pt-3 text-center text-[11px] text-ink-muted sm:mt-4 sm:pt-3.5 sm:text-[11.5px]">
               نسخة عرض تجريبية — لا تستخدم كلمة مرور حقيقية.
             </p>
           </div>
         </Reveal>
 
-        <p className="text-center text-xs text-ink-muted lg:text-start">
+        <p className="shrink-0 text-center text-[11px] text-ink-muted sm:text-xs lg:text-start">
           منصة الأستاذ {siteName} للأحياء · الصف الثالث الثانوي
         </p>
       </main>
 
-      <div className="relative order-1 h-[34vh] shrink-0 overflow-hidden bg-[#06110e] sm:h-[38vh] lg:order-2 lg:col-span-6 lg:h-auto lg:min-h-dvh">
+      <div className="relative order-1 h-[24vh] shrink-0 overflow-hidden bg-[#06110e] sm:h-[26vh] lg:order-2 lg:col-span-6 lg:h-dvh">
         <img
           src={assetPath('/brand/teacher-login.jpg')}
           alt={`الأستاذ ${siteName} أستاذ مادة الأحياء`}
           className={cn(
-            'size-full object-cover object-[50%_18%] transition-transform duration-700 ease-out',
+            'absolute inset-0 size-full object-cover object-[50%_16%] transition-transform duration-700 ease-out',
             open ? 'scale-106 brightness-108' : 'scale-100',
           )}
         />
