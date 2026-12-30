@@ -73,7 +73,7 @@ export function LessonList({ units, videos }: { units: Unit[]; videos: Video[] }
             className={cn(
               'pressable shrink-0 rounded-full border px-4 py-1.5 text-xs font-bold transition-colors',
               !selectedUnit
-                ? 'border-surface-dark bg-surface-dark text-lit'
+                ? 'border-surface-dark bg-surface-dark text-white'
                 : 'border-line bg-lit text-ink-soft hover:border-ink hover:text-ink',
             )}
           >

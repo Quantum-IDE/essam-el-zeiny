@@ -17,8 +17,8 @@ export function LessonRow({ video, lead, onPoint }: { video: Video; lead?: strin
       <span
         className={
           lead
-            ? 'inline-flex h-10 shrink-0 items-center justify-center rounded-xl bg-glass px-3 text-xs font-bold text-ink whitespace-nowrap transition-colors group-hover:bg-surface-dark group-hover:text-lit'
-            : 'grid size-11 shrink-0 place-items-center rounded-xl bg-glass font-display text-base font-bold text-ink tabular-nums transition-colors group-hover:bg-surface-dark group-hover:text-lit md:w-13'
+            ? 'inline-flex h-10 shrink-0 items-center justify-center rounded-xl bg-glass px-3 text-xs font-bold text-ink whitespace-nowrap transition-colors group-hover:bg-surface-dark group-hover:text-white'
+            : 'grid size-11 shrink-0 place-items-center rounded-xl bg-glass font-display text-base font-bold text-ink tabular-nums transition-colors group-hover:bg-surface-dark group-hover:text-white md:w-13'
         }
       >
         {lead ?? formatNumber(video.order)}

@@ -71,7 +71,7 @@ export default async function LevelPage() {
             <div className="mt-6 border-t border-line pt-5">
               <div className="flex items-center justify-between text-xs font-bold">
                 <span>البيانات الظاهرة</span>
-                <span className="tabular-nums text-carmine">{written} / {structures.length}</span>
+                <bdi dir="ltr" className="tabular-nums text-carmine">{written} / {structures.length}</bdi>
               </div>
               <p className="mt-3 text-sm font-bold text-ink">
                 {complete
@@ -90,7 +90,7 @@ export default async function LevelPage() {
         <Reveal className="bio-card p-4 sm:p-7 xl:col-span-8" delay={80}>
           <div className="mb-4 flex items-center justify-between border-b border-line pb-3 text-xs font-bold">
             <span className="text-ink">لوحة — الخلية الحيوانية التفاعلية</span>
-            <span className="rounded-full bg-carmine-soft px-3 py-1 text-carmine tabular-nums">{written} / {structures.length}</span>
+            <bdi dir="ltr" className="rounded-full bg-carmine-soft px-3 py-1 text-carmine tabular-nums">{written} / {structures.length}</bdi>
           </div>
           <div className="plate-surface rounded-2xl bg-glass p-2 sm:p-4">
             <PlateFigure plate="animal-cell" pointers={pointers} layout="both" mode="highlight" reveal preload />

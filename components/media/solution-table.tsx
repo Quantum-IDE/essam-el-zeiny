@@ -116,7 +116,7 @@ export function SolutionTable({
                     className={cn(
                       'inline-flex shrink-0 items-center gap-1 rounded-full border px-3 py-1 text-xs font-bold transition-colors',
                       active
-                        ? 'border-surface-dark bg-surface-dark text-lit'
+                        ? 'border-surface-dark bg-surface-dark text-white'
                         : 'border-line bg-lit text-ink-soft',
                     )}
                   >
@@ -142,7 +142,7 @@ export function SolutionTable({
               className={cn(
                 'pressable shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-bold transition-colors',
                 !selectedUnit
-                  ? 'border-surface-dark bg-surface-dark text-lit'
+                  ? 'border-surface-dark bg-surface-dark text-white'
                   : 'border-line bg-lit text-ink-soft hover:border-ink hover:text-ink',
               )}
             >

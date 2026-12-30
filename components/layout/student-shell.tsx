@@ -107,7 +107,7 @@ export function StudentShell({ student, children }: { student: StudentInfo; chil
                 type="button"
                 aria-label="إغلاق القائمة"
                 onClick={() => setOpen(false)}
-                className="pressable grid size-10 shrink-0 place-items-center rounded-xl border border-white/20 text-lit hover:bg-white/10"
+                className="pressable grid size-10 shrink-0 place-items-center rounded-xl border border-white/20 text-white hover:bg-white/10"
               >
                 <X aria-hidden size={20} strokeWidth={1.85} />
               </button>
@@ -130,12 +130,12 @@ function SidebarContent({ student, onNavigate }: { student: StudentInfo; onNavig
       <div className="flex items-center gap-3 rounded-2xl bg-white/8 p-3.5 ring-1 ring-white/10">
         <span
           aria-hidden
-          className="grid size-10 shrink-0 place-items-center rounded-xl bg-carmine font-display text-base font-bold text-lit"
+          className="grid size-10 shrink-0 place-items-center rounded-xl bg-carmine font-display text-base font-bold text-white"
         >
           {student.firstName.charAt(0)}
         </span>
         <span className="min-w-0">
-          <span className="block truncate text-sm font-bold text-lit">{student.name}</span>
+          <span className="block truncate text-sm font-bold text-white">{student.name}</span>
           <span className="block truncate text-xs text-on-ink-soft">{student.gradeName}</span>
         </span>
       </div>
@@ -156,8 +156,8 @@ function SidebarContent({ student, onNavigate }: { student: StudentInfo; onNavig
                       className={cn(
                         'pressable flex min-h-11 items-center gap-3 rounded-xl px-3 text-[14.5px] transition-colors',
                         current
-                          ? 'bg-lit font-bold text-obsidian shadow-card'
-                          : 'font-medium text-on-ink-soft hover:bg-white/8 hover:text-lit',
+                          ? 'bg-white font-bold text-[#0f1d1a] shadow-card'
+                          : 'font-medium text-on-ink-soft hover:bg-white/8 hover:text-white',
                       )}
                     >
                       <Icon aria-hidden size={18} strokeWidth={current ? 2.15 : 1.75} className="shrink-0" />
@@ -166,7 +166,7 @@ function SidebarContent({ student, onNavigate }: { student: StudentInfo; onNavig
                         <span
                           className={cn(
                             'ms-auto rounded-full px-2 py-0.5 text-[10.5px] font-bold',
-                            current ? 'bg-glass text-ink' : 'bg-white/12 text-lit',
+                            current ? 'bg-[#e5e0d5] text-[#13201d]' : 'bg-white/14 text-white',
                           )}
                         >
                           {badge}
@@ -187,7 +187,7 @@ function SidebarContent({ student, onNavigate }: { student: StudentInfo; onNavig
           type="button"
           disabled={leaving}
           onClick={() => startLeaving(() => endDemoSession())}
-          className="pressable flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-sm font-medium text-on-ink-soft transition-colors hover:bg-white/8 hover:text-lit disabled:opacity-50"
+          className="pressable flex min-h-11 w-full items-center gap-3 rounded-xl px-3 text-sm font-medium text-on-ink-soft transition-colors hover:bg-white/8 hover:text-white disabled:opacity-50"
         >
           <LogOut aria-hidden size={17} strokeWidth={1.75} />
           {leaving ? 'جارٍ الخروج…' : 'تسجيل الخروج'}

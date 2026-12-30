@@ -33,7 +33,7 @@ export async function WatchPage({ kind, slug }: { kind: VideoKind; slug: string 
             <VideoPlayer key={video.slug} video={video} />
           </div>
           <div className="ground-ink flex flex-col px-5 py-6 md:px-10 lg:order-1 lg:col-span-3 lg:p-0">
-            <Link href={nav[kind].href} className="type-ui -mt-2 flex min-h-11 items-center gap-2 self-start text-on-ink-soft hover:text-lit hover:underline">
+            <Link href={nav[kind].href} className="type-ui -mt-2 flex min-h-11 items-center gap-2 self-start text-on-ink-soft hover:text-white hover:underline">
               <ArrowRight aria-hidden size={20} strokeWidth={1.75} />
               {words.back}
             </Link>

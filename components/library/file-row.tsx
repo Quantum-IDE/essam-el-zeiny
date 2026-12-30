@@ -6,9 +6,9 @@ import type { LibraryFile } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
 const covers: Record<LibraryFile['cover'], string> = {
-  carmine: 'bg-carmine text-lit',
-  ink: 'bg-surface-dark text-lit',
-  line: 'bg-ink-soft text-lit',
+  carmine: 'bg-carmine text-white',
+  ink: 'bg-surface-dark text-white',
+  line: 'bg-ink-soft text-white',
   lit: 'border border-line bg-glass text-ink',
 }
 
@@ -40,7 +40,7 @@ export function FileRow({ file }: { file: LibraryFile }) {
         </span>
       </span>
 
-      <span aria-hidden className="grid size-9 shrink-0 place-items-center rounded-full bg-glass text-ink transition-colors group-hover:bg-surface-dark group-hover:text-lit sm:size-10">
+      <span aria-hidden className="grid size-9 shrink-0 place-items-center rounded-full bg-glass text-ink transition-colors group-hover:bg-surface-dark group-hover:text-white sm:size-10">
         <ArrowLeft size={16} strokeWidth={1.85} />
       </span>
     </Link>

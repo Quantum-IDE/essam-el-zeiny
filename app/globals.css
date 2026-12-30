@@ -293,6 +293,10 @@
 
 /* Keep SVG biological plates bright & readable in dark mode */
 :root[data-theme='dark'] .plate-surface {
+  --ground: #f4f1ea;
+  --pointer: #475450;
+  --pointer-strong: #13201d;
+  --pointer-on-strong: #f4f1ea;
   background: #f4f1ea;
   color: #13201d;
 }

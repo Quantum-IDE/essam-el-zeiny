@@ -41,9 +41,9 @@ type Props = {
 }
 
 const gutters: Record<Layout, string> = {
-  both: 'px-9 md:pe-0 md:ps-[228px] lg:px-[228px]',
-  single: 'px-9 md:pe-0 md:ps-[204px]',
-  top: 'pt-14 md:pt-20',
+  both: 'px-9 @[560px]:pe-0 @[560px]:ps-[216px] @[820px]:px-[216px]',
+  single: 'px-9 @[560px]:pe-0 @[560px]:ps-[204px]',
+  top: 'pt-14 @[560px]:pt-20',
   inset: '',
   key: 'px-9',
 }
@@ -118,16 +118,16 @@ export function PlateFigure({
     layout === 'inset'
       ? [{ slots: arrange(items.map((item) => ({ ...item, side: 'right' as const })), { gap: 24, outset: -7, lead: 34, range: [14, 78] }), className: '', names: true }]
       : [
-          { slots: phone, className: layout === 'key' ? '' : 'md:hidden', names: false },
+          { slots: phone, className: layout === 'key' ? '' : '@[560px]:hidden', names: false },
           ...(layout === 'both'
             ? [
-                { slots: oneMargin, className: 'hidden md:block lg:hidden', names: true },
-                { slots: arrange(items, { gap: 11, outset: 5, lead: 7 }), className: 'hidden lg:block', names: true },
+                { slots: oneMargin, className: 'hidden @[560px]:block @[820px]:hidden', names: true },
+                { slots: arrange(items, { gap: 11, outset: 5, lead: 7 }), className: 'hidden @[820px]:block', names: true },
               ]
             : []),
-          ...(layout === 'single' ? [{ slots: oneMargin, className: 'hidden md:block', names: true }] : []),
+          ...(layout === 'single' ? [{ slots: oneMargin, className: 'hidden @[560px]:block', names: true }] : []),
           ...(layout === 'top'
-            ? [{ slots: arrange(items.map((item) => ({ ...item, side: 'top' as const })), { gap: 0, outset: 8, lead: 0 }), className: 'hidden md:block', names: true }]
+            ? [{ slots: arrange(items.map((item) => ({ ...item, side: 'top' as const })), { gap: 0, outset: 8, lead: 0 }), className: 'hidden @[560px]:block', names: true }]
             : []),
         ]
 
@@ -135,7 +135,7 @@ export function PlateFigure({
 
   return (
     <figure
-      className={className}
+      className={cn('@container w-full', className)}
       onKeyDown={(event) => {
         if (event.key !== 'Escape') return
         setSelected(null)
@@ -164,9 +164,9 @@ export function PlateFigure({
           ))}
         </div>
       </div>
-      {caption && <p className="type-small mt-3 px-5 text-ink-soft md:px-0">{caption}</p>}
+      {caption && <p className="type-small mt-3 px-2 text-ink-soft @[560px]:px-0">{caption}</p>}
       {layout !== 'inset' && !hideKey && (
-        <ol className={cn('mt-4 px-5', layout !== 'key' && 'md:hidden', keyClassName)}>
+        <ol className={cn('mt-4 grid gap-x-4 px-2 @[380px]:grid-cols-2', layout !== 'key' && '@[560px]:hidden', keyClassName)}>
           {items
             .filter((item) => layout !== 'top' || nameOf(item))
             .sort((a, b) => a.structure.order - b.structure.order)
