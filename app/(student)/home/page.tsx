@@ -56,7 +56,7 @@ export default async function HomePage() {
             </div>
             <Link
               href={nav.explain.href}
-              className="pressable inline-flex min-h-12 items-center gap-2 rounded-full bg-[#a3e635] px-7 text-sm font-extrabold text-[#091714] shadow-float transition-transform hover:-translate-y-0.5"
+              className="pressable inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#a3e635] px-7 text-sm font-extrabold text-[#091714] shadow-float transition-transform hover:-translate-y-0.5 sm:w-auto"
             >
               ابدأ المذاكرة
               <ArrowLeft aria-hidden size={17} strokeWidth={2.4} />

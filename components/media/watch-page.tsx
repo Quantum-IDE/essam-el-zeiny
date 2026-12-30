@@ -29,7 +29,7 @@ export async function WatchPage({ kind, slug }: { kind: VideoKind; slug: string 
       {/* On phones this wrapper disappears so the player can stay sticky down the whole page. */}
       <div className="ground-ink contents lg:block">
         <div className="contents lg:page-width lg:grid lg:grid-cols-12 lg:gap-x-6 lg:py-8">
-          <div className="ground-ink z-20 lg:order-2 lg:col-span-9 portrait:sticky portrait:top-14 portrait:lg:static">
+          <div className="ground-ink z-20 lg:order-2 lg:col-span-9 portrait:sticky portrait:top-16 portrait:lg:static">
             <VideoPlayer key={video.slug} video={video} />
           </div>
           <div className="ground-ink flex flex-col px-5 py-6 md:px-10 lg:order-1 lg:col-span-3 lg:p-0">

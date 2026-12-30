@@ -27,7 +27,7 @@ export default function PublicHome() {
 
       {/* ── Crisp Sticky Header ── */}
       <header className="glass-bar sticky top-0 z-40">
-        <div className="page-width flex h-17 items-center justify-between gap-4">
+        <div className="page-width flex h-16 items-center justify-between gap-2 sm:h-17 sm:gap-4">
           <Wordmark href="/" />
           <nav aria-label="أقسام الصفحة" className="hidden items-center gap-7 text-sm font-semibold text-ink-soft md:flex">
             <a href="#cards" className="transition-colors hover:text-ink">الأقسام</a>
@@ -35,7 +35,7 @@ export default function PublicHome() {
             <a href="#library" className="transition-colors hover:text-ink">المكتبة</a>
             <a href="#immune" className="transition-colors hover:text-ink">المناعة 3D</a>
           </nav>
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
             <ThemeToggle />
             <Link
               href={nav.login.href}
@@ -45,7 +45,7 @@ export default function PublicHome() {
             </Link>
             <Link
               href={nav.login.href}
-              className={buttonClass('primary', 'min-h-10 rounded-full px-5 text-sm')}
+              className={buttonClass('primary', 'min-h-10 rounded-full px-4 text-xs sm:px-5 sm:text-sm whitespace-nowrap')}
             >
               اعمل حساب
             </Link>
@@ -55,7 +55,7 @@ export default function PublicHome() {
 
       <main id="main">
         {/* ── Full-Bleed Immersive Bio-Lab Hero with Custom 3D Backdrop ── */}
-        <section className="bio-hex-bg relative overflow-hidden pt-12 pb-24 text-white lg:pt-16 lg:pb-32">
+        <section className="bio-hex-bg relative overflow-hidden pt-9 pb-20 text-white sm:pt-12 sm:pb-24 lg:pt-16 lg:pb-32">
           <img
             src={assetPath('/brand/hero-bio-lab.jpg')}
             alt=""
@@ -75,7 +75,7 @@ export default function PublicHome() {
                 أ. {siteName} · أحياء الثانوية العامة
               </div>
 
-              <h1 className="font-display mt-6 text-[clamp(40px,5.4vw,76px)] leading-[1.15] font-extrabold text-white">
+              <h1 className="font-display mt-5 text-[clamp(32px,8.2vw,76px)] leading-[1.2] font-extrabold text-white sm:mt-6 sm:leading-[1.15]">
                 طريقك الأسهل
                 <br />
                 لإتقان{' '}
@@ -88,17 +88,17 @@ export default function PublicHome() {
                 حرّك الماوس وتفاعل مع الخريطة الخلوية، وادخل منصة تجمعلك فيديوهات الشرح على الرسومات، وحلول التمارين، والكتب في مكان واحد.
               </p>
 
-              <div className="mt-8 flex flex-wrap items-center gap-3">
+              <div className="mt-7 flex flex-col gap-3 sm:mt-8 sm:flex-row sm:flex-wrap sm:items-center">
                 <Link
                   href={nav.login.href}
-                  className="pressable inline-flex min-h-12 items-center gap-2 rounded-full bg-[#a3e635] px-8 text-[15px] font-extrabold text-[#091714] shadow-float hover:-translate-y-0.5 hover:bg-[#bef264]"
+                  className="pressable inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full bg-[#a3e635] px-8 text-[15px] font-extrabold text-[#091714] shadow-float hover:-translate-y-0.5 hover:bg-[#bef264] sm:w-auto"
                 >
                   ابدأ رحلتك الآن
                   <ArrowLeft aria-hidden size={18} strokeWidth={2.3} />
                 </Link>
                 <a
                   href="#cards"
-                  className="pressable inline-flex min-h-12 items-center gap-2 rounded-full border border-white/25 bg-white/10 px-7 text-[15px] font-bold text-white backdrop-blur-sm hover:bg-white/18"
+                  className="pressable inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-7 text-[15px] font-bold text-white backdrop-blur-sm hover:bg-white/18 sm:w-auto"
                 >
                   <Microscope aria-hidden size={17} strokeWidth={2} />
                   استكشف المنصة

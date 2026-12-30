@@ -14,7 +14,7 @@ export default async function StudentLayout({ children }: { children: React.Reac
       <SkipLink />
       <OfflineBar />
       <StudentShell student={{ name: student.name, firstName: student.firstName, email: student.email, gradeName: student.grade.name }}>
-        <main id="main" className="pb-[calc(64px+env(safe-area-inset-bottom))] md:pb-0">{children}</main>
+        <main id="main" className="pb-[calc(76px+env(safe-area-inset-bottom))] md:pb-0">{children}</main>
       </StudentShell>
       <TabBar />
     </>

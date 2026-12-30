@@ -24,8 +24,8 @@ export function Wordmark({ href, className, dark }: { href: string; className?: 
         className="size-9 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105 md:size-10"
       />
       <span className="flex flex-col">
-        <span>{siteName}</span>
-        <span className={cn('text-[10.5px] font-medium', dark ? 'text-on-ink-soft' : 'text-ink-soft')}>
+        <span className="whitespace-nowrap">{siteName}</span>
+        <span className={cn('hidden text-[10.5px] font-medium sm:block', dark ? 'text-on-ink-soft' : 'text-ink-soft')}>
           أحياء · ثالث ثانوي
         </span>
       </span>

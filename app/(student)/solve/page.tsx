@@ -6,14 +6,17 @@ import { PlateFigure } from '@/components/pointer/plate-figure'
 import { EmptyList } from '@/components/states/list-states'
 import { assetPath } from '@/lib/asset'
 import { platformGradeSlug } from '@/lib/copy'
-import { getVideos } from '@/lib/data'
+import { getUnits, getVideos } from '@/lib/data'
 import { requireStudent } from '@/lib/session'
 
 export const metadata: Metadata = { title: 'فيديوهات الحل', description: 'جدول الحلول حسب الوحدة والمدة والحالة.' }
 
 export default async function SolvePage() {
   const student = await requireStudent()
-  const videos = await getVideos(student.id, 'solve', { grade: platformGradeSlug })
+  const [units, videos] = await Promise.all([
+    getUnits(platformGradeSlug),
+    getVideos(student.id, 'solve', { grade: platformGradeSlug }),
+  ])
 
   return (
     <div className="page-width py-6 lg:py-10">
@@ -67,7 +70,7 @@ export default async function SolvePage() {
 
         <div className="bio-card overflow-hidden p-2 sm:p-4">
           {videos.length ? (
-            <SolutionTable videos={videos} params={{ q: '', unit: '', sort: '', dir: '' }} />
+            <SolutionTable videos={videos} units={units} />
           ) : (
             <EmptyList>لا توجد فيديوهات هنا بعد.</EmptyList>
           )}

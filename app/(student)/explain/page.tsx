@@ -48,7 +48,7 @@ export default async function ExplainPage() {
         </section>
       </Reveal>
 
-      <div className="mt-8">
+      <div className="mt-6">
         {videos.length ? (
           <LessonList units={units} videos={videos} />
         ) : (
