@@ -29,7 +29,7 @@ export function TabBar() {
                 href={href}
                 aria-current={current ? 'page' : undefined}
                 className={cn(
-                  'pressable relative flex min-h-14 flex-col items-center justify-center gap-0.5 rounded-xl px-1 text-[11.5px] leading-tight transition-colors',
+                  'pressable relative flex min-h-14 flex-col items-center justify-center gap-1 rounded-xl px-1 text-[11.5px] leading-[1.4] transition-colors',
                   current ? 'font-bold text-ink' : 'font-medium text-ink-soft hover:text-ink',
                 )}
               >

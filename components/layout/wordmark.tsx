@@ -9,7 +9,7 @@ export function Wordmark({ href, className, dark }: { href: string; className?: 
     <Link
       href={href}
       className={cn(
-        'group inline-flex min-h-11 items-center gap-2.5 font-display text-[19px] leading-none font-bold tracking-tight transition-opacity hover:opacity-85 md:text-[22px]',
+        'group inline-flex min-h-11 items-center gap-2.5 font-display text-[17px] font-bold transition-opacity hover:opacity-85 sm:text-[19px] md:text-[21px]',
         dark ? 'text-white' : 'text-ink',
         className,
       )}
@@ -23,9 +23,9 @@ export function Wordmark({ href, className, dark }: { href: string; className?: 
         unoptimized
         className="size-9 shrink-0 object-contain transition-transform duration-200 group-hover:scale-105 md:size-10"
       />
-      <span className="flex flex-col">
-        <span className="whitespace-nowrap">{siteName}</span>
-        <span className={cn('hidden text-[10.5px] font-medium sm:block', dark ? 'text-on-ink-soft' : 'text-ink-soft')}>
+      <span className="flex flex-col justify-center gap-1 py-0.5">
+        <span className="leading-[1.3] whitespace-nowrap">{siteName}</span>
+        <span className={cn('hidden font-sans text-[10.5px] leading-[1.35] font-medium whitespace-nowrap sm:block', dark ? 'text-on-ink-soft' : 'text-ink-soft')}>
           أحياء · ثالث ثانوي
         </span>
       </span>

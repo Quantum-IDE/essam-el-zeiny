@@ -10,15 +10,18 @@ export function BioHeroCanvas() {
     const canvas = canvasRef.current
     if (!canvas) return
     const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches
+    const isCoarsePointer = matchMedia('(pointer: coarse)').matches
     const ctx = canvas.getContext('2d')
     if (!ctx) return
 
     let width = 0
     let height = 0
     let frame = 0
+    let inView = true
     const mouse = { x: -1000, y: -1000 }
 
-    const nodes = Array.from({ length: 28 }, (_, i) => ({
+    const nodeCount = isCoarsePointer ? 16 : 24
+    const nodes = Array.from({ length: nodeCount }, (_, i) => ({
       x: Math.random(),
       y: Math.random(),
       vx: (Math.random() - 0.5) * 0.00028,
@@ -31,7 +34,7 @@ export function BioHeroCanvas() {
       const rect = canvas.getBoundingClientRect()
       width = rect.width
       height = rect.height
-      const dpr = Math.min(window.devicePixelRatio || 1, 2)
+      const dpr = Math.min(window.devicePixelRatio || 1, 1.5)
       canvas.width = Math.round(width * dpr)
       canvas.height = Math.round(height * dpr)
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0)
@@ -49,11 +52,17 @@ export function BioHeroCanvas() {
     }
 
     resize()
-    window.addEventListener('resize', resize)
-    canvas.parentElement?.addEventListener('mousemove', onMove)
-    canvas.parentElement?.addEventListener('mouseleave', onLeave)
+    window.addEventListener('resize', resize, { passive: true })
+    if (!isCoarsePointer) {
+      canvas.parentElement?.addEventListener('mousemove', onMove, { passive: true })
+      canvas.parentElement?.addEventListener('mouseleave', onLeave)
+    }
 
     const draw = () => {
+      if (!inView) {
+        frame = 0
+        return
+      }
       ctx.clearRect(0, 0, width, height)
 
       for (const n of nodes) {
@@ -75,8 +84,8 @@ export function BioHeroCanvas() {
           const bx = b.x * width
           const by = b.y * height
           const dist = Math.hypot(ax - bx, ay - by)
-          if (dist < 150) {
-            ctx.strokeStyle = `rgba(180, 224, 218, ${(1 - dist / 150) * 0.14})`
+          if (dist < 140) {
+            ctx.strokeStyle = `rgba(180, 224, 218, ${(1 - dist / 140) * 0.14})`
             ctx.lineWidth = 1
             ctx.beginPath()
             ctx.moveTo(ax, ay)
@@ -85,15 +94,17 @@ export function BioHeroCanvas() {
           }
         }
 
-        // Mouse attraction line
-        const mDist = Math.hypot(ax - mouse.x, ay - mouse.y)
-        if (mDist < 170) {
-          ctx.strokeStyle = `rgba(163, 230, 53, ${(1 - mDist / 170) * 0.35})`
-          ctx.lineWidth = 1.2
-          ctx.beginPath()
-          ctx.moveTo(ax, ay)
-          ctx.lineTo(mouse.x, mouse.y)
-          ctx.stroke()
+        // Mouse attraction line (desktop only)
+        if (!isCoarsePointer) {
+          const mDist = Math.hypot(ax - mouse.x, ay - mouse.y)
+          if (mDist < 170) {
+            ctx.strokeStyle = `rgba(163, 230, 53, ${(1 - mDist / 170) * 0.35})`
+            ctx.lineWidth = 1.2
+            ctx.beginPath()
+            ctx.moveTo(ax, ay)
+            ctx.lineTo(mouse.x, mouse.y)
+            ctx.stroke()
+          }
         }
 
         ctx.fillStyle = a.color
@@ -104,13 +115,29 @@ export function BioHeroCanvas() {
         ctx.globalAlpha = 1
       }
 
-      if (!reduced) frame = requestAnimationFrame(draw)
+      if (!reduced && !isCoarsePointer) frame = requestAnimationFrame(draw)
     }
+
+    const observer =
+      'IntersectionObserver' in window
+        ? new IntersectionObserver(
+            (entries) => {
+              const visible = entries.some((entry) => entry.isIntersecting)
+              inView = visible
+              if (visible && !frame && !reduced && !isCoarsePointer) {
+                frame = requestAnimationFrame(draw)
+              }
+            },
+            { threshold: 0.01 },
+          )
+        : null
+    observer?.observe(canvas)
 
     draw()
 
     return () => {
       cancelAnimationFrame(frame)
+      observer?.disconnect()
       window.removeEventListener('resize', resize)
       canvas.parentElement?.removeEventListener('mousemove', onMove)
       canvas.parentElement?.removeEventListener('mouseleave', onLeave)

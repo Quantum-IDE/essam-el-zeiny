@@ -75,7 +75,7 @@ export default function PublicHome() {
                 أ. {siteName} · أحياء الثانوية العامة
               </div>
 
-              <h1 className="font-display mt-5 text-[clamp(32px,8.2vw,76px)] leading-[1.2] font-extrabold text-white sm:mt-6 sm:leading-[1.15]">
+              <h1 className="font-display mt-5 text-[clamp(32px,8.2vw,76px)] leading-[1.38] font-extrabold text-white sm:mt-6 sm:leading-[1.32]">
                 طريقك الأسهل
                 <br />
                 لإتقان{' '}
@@ -163,7 +163,7 @@ export default function PublicHome() {
         </section>
 
         {/* ── Original Syllabus Index Deck (clean seam bridge, zero marquee copy) ── */}
-        <section aria-label="فهرس وحدات المنهج" className="page-width relative z-20 -mt-9">
+        <section aria-label="فهرس وحدات المنهج" className="page-width relative z-20 -mt-5 lg:-mt-9">
           <div className="grid grid-cols-2 overflow-hidden rounded-[20px] border border-line bg-lit shadow-float sm:grid-cols-3 lg:grid-cols-5">
             {syllabusUnits.map((unit, i) => (
               <Link
