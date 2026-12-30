@@ -61,19 +61,23 @@ export default async function LevelPage() {
         </section>
       </Reveal>
 
-      <div className="mt-6 grid gap-6 xl:grid-cols-12 xl:items-start">
-        <Reveal className="xl:col-span-4" delay={50}>
-          <div className="bio-card p-6">
-            <p className="text-xs font-bold text-carmine">إحصاءاتك الحالية</p>
-            <p className="type-numeral mt-2 text-ink"><AnimatedNumber value={student.level} /></p>
-            <p className="mt-2 text-lg font-bold text-carmine">{formatCount(student.points, 'point')}</p>
+      <div className="mt-6 grid gap-6">
+        <Reveal delay={50}>
+          <div className="bio-card flex flex-col gap-6 p-6 md:flex-row md:items-center md:justify-between">
+            <div>
+              <p className="text-xs font-bold text-carmine">إحصاءاتك الحالية</p>
+              <div className="mt-2 flex items-baseline gap-4">
+                <p className="type-numeral text-ink"><AnimatedNumber value={student.level} /></p>
+                <p className="text-lg font-bold text-carmine">{formatCount(student.points, 'point')}</p>
+              </div>
+            </div>
 
-            <div className="mt-6 border-t border-line pt-5">
-              <div className="flex items-center justify-between text-xs font-bold">
+            <div className="border-t border-line pt-5 md:max-w-md md:border-s md:border-t-0 md:ps-6 md:pt-0">
+              <div className="flex items-center justify-between gap-4 text-xs font-bold">
                 <span>البيانات الظاهرة</span>
                 <span className="tabular-nums text-carmine">{written} / {structures.length}</span>
               </div>
-              <p className="mt-3 text-sm font-bold text-ink">
+              <p className="mt-2 text-sm font-bold text-ink">
                 {complete
                   ? 'اكتملت بيانات هذا المستوى.'
                   : written
@@ -87,13 +91,15 @@ export default async function LevelPage() {
           </div>
         </Reveal>
 
-        <Reveal className="bio-card p-4 sm:p-7 xl:col-span-8" delay={80}>
+        <Reveal className="bio-card p-4 sm:p-7" delay={80}>
           <div className="mb-4 flex items-center justify-between border-b border-line pb-3 text-xs font-bold">
             <span className="text-ink">لوحة — الخلية الحيوانية التفاعلية</span>
             <span className="rounded-full bg-carmine-soft px-3 py-1 text-carmine tabular-nums">{written} / {structures.length}</span>
           </div>
-          <div className="plate-surface rounded-2xl bg-glass p-2 sm:p-4">
-            <PlateFigure plate="animal-cell" pointers={pointers} layout="both" mode="highlight" reveal preload />
+          <div className="plate-surface overflow-x-auto rounded-2xl bg-glass p-3 sm:p-6">
+            <div className="mx-auto min-w-0 max-w-[960px]">
+              <PlateFigure plate="animal-cell" pointers={pointers} layout="both" mode="highlight" reveal preload />
+            </div>
           </div>
         </Reveal>
       </div>

@@ -41,8 +41,8 @@ type Props = {
 }
 
 const gutters: Record<Layout, string> = {
-  both: 'px-9 md:pe-0 md:ps-[228px] lg:px-[228px]',
-  single: 'px-9 md:pe-0 md:ps-[204px]',
+  both: 'px-9 md:pe-0 md:ps-[188px] lg:px-[168px] xl:px-[204px]',
+  single: 'px-9 md:pe-0 md:ps-[188px]',
   top: 'pt-14 md:pt-20',
   inset: '',
   key: 'px-9',
